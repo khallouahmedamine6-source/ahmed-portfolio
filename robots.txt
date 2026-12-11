@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://khallouahmedamine6-source.github.io/ahmed-portfolio/sitemap.xml
